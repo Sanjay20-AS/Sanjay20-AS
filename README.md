@@ -56,6 +56,9 @@ Building intelligent, scalable applications with Python, Java &amp;</sub></p>
 </picture></a>
 </p>
 
+### Open Source Contributions
+[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-PLUGIN--JDBC-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
+
 <h2>Selected work</h2>
 
 <table width="100%">
